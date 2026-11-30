@@ -78,7 +78,11 @@ const me = {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yehos26&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yehos26/Yehos26/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yehos26/Yehos26/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yehos26/Yehos26/output/github-snake-dark.svg" />
+  </picture>
 </p>
 
 <!-- Footer banner -->
