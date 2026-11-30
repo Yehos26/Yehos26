@@ -36,20 +36,33 @@ const me = {
 
 <p align="center">
   <b>Languages</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,python,js,ts,html,css,latex&perline=10" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,kotlin,dart,swift,c,cpp,cs,html,css,sass,bash,md,latex&perline=8" alt="Languages" />
+  <br/>
+  <img src="https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white" alt="Objective-C" />
 </p>
 
 <p align="center">
   <b>Frameworks & Runtimes</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,dotnet,flutter,dart,maven&perline=10" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,nodejs,flutter,dotnet,maven,cmake&perline=8" alt="Frameworks" />
+  <br/>
+  <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
 </p>
 
 <p align="center">
-  <b>Tools & Others</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows&perline=10" alt="Tools" />
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
+  <b>AI Tools</b><br/><br/>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Higgsfield_AI-1C1C1C?style=for-the-badge&logoColor=white" alt="Higgsfield AI" />
+</p>
+
+<p align="center">
+  <b>Design, Automation & Tools</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,windows&perline=8" alt="Tools" />
+  <br/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
 </p>
 
@@ -65,7 +78,11 @@ const me = {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yehos26&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yehos26/Yehos26/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yehos26/Yehos26/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Yehos26/Yehos26/output/github-snake-dark.svg" />
+  </picture>
 </p>
 
 <!-- Footer banner -->
