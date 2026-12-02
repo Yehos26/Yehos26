@@ -15,6 +15,7 @@
   <a href="https://www.linkedin.com/in/yunus-emre-ho%C5%9F-9b227a247/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://medium.com/@yunusemreho_41452"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://codepen.io/Yunus-Emre-Ho"><img src="https://img.shields.io/badge/CodePen-111111?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
+  <a href="https://www.yehos.info/"><img src="https://img.shields.io/badge/Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website" /></a>
   <img src="https://komarev.com/ghpvc/?username=Yehos26&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
@@ -22,15 +23,9 @@
 
 ## 👋 About Me
 
-```ts
-const me = {
-  role: "Software Developer",
-  passion: "Everything software — from simple scripts to complex architectures",
-  currentlyDoing: "Learning, experimenting and building challenging projects",
-  belief: "Small ideas can grow into powerful solutions through code",
-  openTo: ["Collaboration", "Open source", "New tech adventures"],
-};
-```
+Hi, I'm Yunus Emre, a software developer who enjoys everything about building software, from small scripts to complex architectures. I spend most of my time learning, experimenting and taking on challenging projects, because I believe small ideas can grow into powerful solutions through code.
+
+I'm always open to collaboration, open source work and new tech adventures. You can learn more about me and my work on my [personal website](https://www.yehos.info/).
 
 ## 🛠️ Tech Stack
 
